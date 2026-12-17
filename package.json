@@ -1,0 +1,54 @@
+{
+  "name": "dsh-plugin-format-workbench",
+  "version": "1.2.0",
+  "description": "探明平台「格式排版」工作台：按角色与报告分部（封面/目录/图清单/正文/附件/页眉页脚/表格/图/公式）识别范本格式并套用重排，支持模板排版 / 自定义格式 / 我的方案。",
+  "type": "module",
+  "main": "lib/index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon.svg": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "lib",
+    "web",
+    "scripts",
+    "icon.svg",
+    "locale",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "report-format",
+    "typography",
+    "docx"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiangsheng9/dsh-plugin-format-workbench.git"
+  },
+  "homepage": "https://github.com/jiangsheng9/dsh-plugin-format-workbench#readme",
+  "bugs": {
+    "url": "https://github.com/jiangsheng9/dsh-plugin-format-workbench/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  }
+}

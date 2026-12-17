@@ -1,0 +1,15 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / tooling
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local test output and working files
+*.log
+dist/
+build/
+coverage/

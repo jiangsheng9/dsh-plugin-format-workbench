@@ -1,0 +1,5 @@
+# 格式排版工作台：Host 半边（/tanming-format 静态页面 + Python 引擎 API）。
+# 浏览器半边由 package.json 的 dsh.client 声明加载（./client）。
+- insert:
+    - id: format-workbench
+      name: 'dsh-plugin-format-workbench'
