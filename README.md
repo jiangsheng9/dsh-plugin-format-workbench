@@ -2,6 +2,35 @@
 
 探明平台「格式排版」能力的 DeepSeek Harness **工作台**插件：在左侧导航出现一个带完整界面的「格式排版」入口，把报告格式识别与套用做成可视化的三步流程。
 
+当前版本：**1.2.0**（DeepSeek Harness `^0.3.0-rc.2`）。
+
+## 安装
+
+### 通过 DSH 插件索引搜索安装（推荐）
+
+1. 在 DSH 的插件管理中启用 **Custom plugin indexes（自定义插件索引 / Discover 发现页）** 功能（如果当前 profile 尚未启用）。
+2. 在索引设置中添加本仓库的插件索引地址：
+
+   ```text
+   https://raw.githubusercontent.com/jiangsheng9/dsh-plugin-format-workbench/main/index.json
+   ```
+
+3. 打开「插件 → 发现」，搜索 **格式排版 / format-workbench**，选择「格式排版工作台」并安装。
+
+索引格式为 DSH plugin market format 1；`index.json` 中的 git 版本固定到本仓库的完整提交 SHA，安装时由 DSH 官方插件管理器执行。
+
+### 直接安装 Git 仓库
+
+已经配置好 GitHub 凭据的插件管理器可以使用索引里的固定提交，或在信任本仓库后从 GitHub 地址安装：
+
+```text
+git+https://github.com/jiangsheng9/dsh-plugin-format-workbench.git
+```
+
+### 本地开发安装
+
+克隆/下载本仓库后，把仓库目录作为 local bundle 交给 DSH 插件管理器安装；修改 Python 引擎或 Host 代码后按 DSH 的插件重载/重启方式生效。本插件只用 DSH 自带的 Node/Python 运行时和 Python 包（`lxml` 等），不需要额外 `npm install` 或构建步骤。
+
 ## 与 dsh-plugin-report-format 的关系
 
 - `dsh-plugin-report-format`：把 `report-format` **技能**（SKILL.md + Python 引擎）注册给 Agent 会话，让模型在对话里替你排版。
