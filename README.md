@@ -9,15 +9,19 @@
 ### 通过 DSH 插件索引搜索安装（推荐）
 
 1. 在 DSH 的插件管理中启用 **Custom plugin indexes（自定义插件索引 / Discover 发现页）** 功能（如果当前 profile 尚未启用）。
-2. 在索引设置中添加本仓库的插件索引地址：
+2. 在索引设置中添加本仓库的插件索引地址（jsDelivr 镜像，已验证可被 DSH 内置 Node 直接获取）：
 
    ```text
-   https://raw.githubusercontent.com/jiangsheng9/dsh-plugin-format-workbench/main/index.json
+   https://fastly.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@main/index.json
    ```
+
+   如果 fastly 节点不可用，可改用 `https://gcore.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@main/index.json`。
+
+   > 某些网络环境中 Node 访问 `raw.githubusercontent.com` / `github.com` 会报 `unable to verify the first certificate`；索引源因此使用 jsDelivr 镜像。索引指向一个固定版本的源码 tarball 静态镜像（同样由 jsDelivr 提供），由 DSH 自带的 pnpm 安装，不依赖本机另行安装 Git。
 
 3. 打开「插件 → 发现」，搜索 **格式排版 / format-workbench**，选择「格式排版工作台」并安装。
 
-索引格式为 DSH plugin market format 1；`index.json` 中的 git 版本固定到本仓库的完整提交 SHA，安装时由 DSH 官方插件管理器执行。
+索引格式为 DSH plugin market format 1；版本 `1.2.0` 的包元数据、sha1/sha512 与源码 tarball 均固定在仓库提交中，安装时由 DSH 官方插件管理器执行。GitHub 仓库与 Release 仍作为源码主站保留。
 
 ### 直接安装 Git 仓库
 
