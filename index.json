@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Jiangsheng DSH report tools",
+    "zh": "靖盛 DeepSeek Harness 报告工具"
+  },
+  "description": {
+    "en": "Community plugin index for report formatting tools built for DeepSeek Harness.",
+    "zh": "为 DeepSeek Harness 提供的中文技术报告格式排版插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "documents": {
+        "title": {
+          "en": "Documents",
+          "zh": "文档处理"
+        }
+      }
+    },
+    "labels": {
+      "docx": {
+        "title": {
+          "en": "Word DOCX",
+          "zh": "Word DOCX"
+        }
+      },
+      "formatting": {
+        "title": {
+          "en": "Formatting",
+          "zh": "排版"
+        }
+      },
+      "chinese-reports": {
+        "title": {
+          "en": "Chinese technical reports",
+          "zh": "中文技术报告"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-format-workbench",
+      "title": {
+        "en": "Report format workbench",
+        "zh": "格式排版工作台"
+      },
+      "description": {
+        "en": "A DeepSeek Harness workbench plugin that learns role and section formats from a DOCX template, applies them to unformatted reports, and verifies the result. Supports headings and caption auto-numbering, TOC, headers/footers, cover styles, tables, page setup, and field-based cross references.",
+        "zh": "DeepSeek Harness 格式排版工作台：从 DOCX 模板识别报告角色与分部格式并套用到待排版报告，支持标题/题注自动编号、目录分级格式、页眉页脚、封面、表格、页面设置及交叉引用校验。"
+      },
+      "icon": "https://raw.githubusercontent.com/jiangsheng9/dsh-plugin-format-workbench/main/icon.svg",
+      "author": "jiangsheng9",
+      "homepage": "https://github.com/jiangsheng9/dsh-plugin-format-workbench#readme",
+      "repository": {
+        "url": "https://github.com/jiangsheng9/dsh-plugin-format-workbench"
+      },
+      "metadata": {
+        "category": "documents",
+        "keywords": [
+          "docx",
+          "word",
+          "report",
+          "formatting",
+          "format",
+          "typography",
+          "排版",
+          "格式",
+          "报告",
+          "标题编号",
+          "题注",
+          "目录",
+          "表格",
+          "deepseek-harness",
+          "dsh-plugin"
+        ],
+        "labels": [
+          "docx",
+          "formatting",
+          "chinese-reports"
+        ],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.2.0",
+          "publishTimestamp": 1797492831,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jiangsheng9/dsh-plugin-format-workbench",
+            "commit": "e7bb0633bbc6cf9f9aaa7bb90b7ee50f3c1450e7"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
