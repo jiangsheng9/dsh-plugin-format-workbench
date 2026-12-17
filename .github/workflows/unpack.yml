@@ -3,7 +3,7 @@ name: Import plugin source archive
 on:
   push:
     paths:
-      - workbench-release.zip
+      - format-workbench-release.zip
   workflow_dispatch:
 
 permissions:
@@ -21,12 +21,12 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if [ ! -f workbench-release.zip ]; then
-            echo 'workbench-release.zip not present; nothing to do.'
+          if [ ! -f format-workbench-release.zip ]; then
+            echo 'format-workbench-release.zip not present; nothing to do.'
             exit 0
           fi
-          unzip -o workbench-release.zip -d .
-          rm -f workbench-release.zip
+          unzip -o format-workbench-release.zip -d .
+          rm -f format-workbench-release.zip
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
