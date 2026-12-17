@@ -9,13 +9,15 @@
 ### 通过 DSH 插件索引搜索安装（推荐）
 
 1. 在 DSH 的插件管理中启用 **Custom plugin indexes（自定义插件索引 / Discover 发现页）** 功能（如果当前 profile 尚未启用）。
-2. 在索引设置中添加本仓库的插件索引地址（jsDelivr 镜像，已验证可被 DSH 内置 Node 直接获取）：
+2. 在索引设置中添加本仓库的插件索引地址（jsDelivr 镜像的固定提交版本，已验证可被 DSH 内置 Node 直接获取）：
 
    ```text
-   https://fastly.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@main/index.json
+   https://fastly.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@6dfe477175c3a5f869ad2981566dca323db345d3/index.json
    ```
 
-   如果 fastly 节点不可用，可改用 `https://gcore.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@main/index.json`。
+   如果 fastly 节点不可用，可改用 `https://gcore.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@6dfe477175c3a5f869ad2981566dca323db345d3/index.json`。
+
+   > 请使用上面带 `@6dfe477…` 的固定版本链接。jsDelivr 的 `@main` 分支缓存可能仍短暂返回旧的 Git 源索引；固定提交链接可立即绕过该旧缓存。
 
    > 某些网络环境中 Node 访问 `raw.githubusercontent.com` / `github.com` 会报 `unable to verify the first certificate`；索引源因此使用 jsDelivr 镜像。索引指向一个固定版本的源码 tarball 静态镜像（同样由 jsDelivr 提供），由 DSH 自带的 pnpm 安装，不依赖本机另行安装 Git。
 
