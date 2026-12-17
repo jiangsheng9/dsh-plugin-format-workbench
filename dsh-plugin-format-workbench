@@ -1,0 +1,41 @@
+{
+  "name": "dsh-plugin-format-workbench",
+  "dist-tags": {
+    "latest": "1.2.0"
+  },
+  "time": {
+    "created": "2026-12-17T07:59:54.000Z",
+    "modified": "2026-12-17T07:59:54.000Z",
+    "1.2.0": "2026-12-17T07:59:54.000Z"
+  },
+  "versions": {
+    "1.2.0": {
+      "name": "dsh-plugin-format-workbench",
+      "version": "1.2.0",
+      "description": "DeepSeek Harness 格式排版工作台：按模板角色/报告分部识别并套用格式",
+      "license": "MIT",
+      "engines": {
+        "dsh": "^0.3.0-rc.2"
+      },
+      "dsh": {
+        "bundle": {
+          "patch": "./cordis.patch.yml"
+        },
+        "client": {
+          "platform": "web",
+          "inject": []
+        }
+      },
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/jiangsheng9/dsh-plugin-format-workbench.git"
+      },
+      "homepage": "https://github.com/jiangsheng9/dsh-plugin-format-workbench#readme",
+      "dist": {
+        "tarball": "https://fastly.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@main/dsh-plugin-format-workbench-1.2.0.tgz",
+        "shasum": "beaf7d156714b1ba7ca1ecb8d21b5c59cdbf8ade",
+        "integrity": "sha512-p25ZOoXInveEJO24x+kC4j5d3q2nkAI4QxVWLDVvBrFAYl2tdhLxJO1JmHdVefQIGHf+i2eOpRngV4XWGwAjtA=="
+      }
+    }
+  }
+}
