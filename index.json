@@ -50,7 +50,7 @@
         "en": "A DeepSeek Harness workbench plugin that learns role and section formats from a DOCX template, applies them to unformatted reports, and verifies the result. Supports headings and caption auto-numbering, TOC, headers/footers, cover styles, tables, page setup, and field-based cross references.",
         "zh": "DeepSeek Harness 格式排版工作台：从 DOCX 模板识别报告角色与分部格式并套用到待排版报告，支持标题/题注自动编号、目录分级格式、页眉页脚、封面、表格、页面设置及交叉引用校验。"
       },
-      "icon": "https://raw.githubusercontent.com/jiangsheng9/dsh-plugin-format-workbench/main/icon.svg",
+      "icon": "https://fastly.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@15e6ba6ee84191815ead27f1ed3b1b40bc7d6b94/icon.svg",
       "author": "jiangsheng9",
       "homepage": "https://github.com/jiangsheng9/dsh-plugin-format-workbench#readme",
       "repository": {
@@ -87,9 +87,8 @@
           "version": "1.2.0",
           "publishTimestamp": 1797492831,
           "source": {
-            "type": "git",
-            "url": "https://github.com/jiangsheng9/dsh-plugin-format-workbench",
-            "commit": "e7bb0633bbc6cf9f9aaa7bb90b7ee50f3c1450e7"
+            "type": "npm",
+            "registry": "https://fastly.jsdelivr.net/gh/jiangsheng9/dsh-plugin-format-workbench@774d077c2b144e58403b79c77dbd71c964ec2194/"
           },
           "engines": {
             "dsh": "^0.3.0-rc.2"
